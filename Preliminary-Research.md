@@ -4,3 +4,5 @@
 [Texas Hold'Em Hand Recognition via Matlab](https://www.pdffiller.com/jsfiller-desk6/?projectId=167797921&expId=3183&expBranch=1#2db29a22282d4d66a89202258ab0d3d6)
 
 [Training a Haar Classifier](http://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
+
+[Demos of different recognition and filtering techniques](https://github.com/inspirit/jsfeat)
