@@ -13,4 +13,6 @@
 
 [Python OCR Library](https://github.com/tmbdev/ocropy)
 
+[Python Unicode Playing Cards](https://pypi.python.org/pypi/unicards)
+
 [Magic the Gathering Card Scanner/Digitizer](https://github.com/chrismeyersfsu/python-card_scan)
