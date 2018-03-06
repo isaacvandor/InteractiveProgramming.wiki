@@ -10,3 +10,5 @@
 [Demos of different recognition and filtering techniques](https://github.com/inspirit/jsfeat)
 
 [Sudoku Solver (could be useful for filtering etc.)](https://github.com/abidrahmank/OpenCV2-Python/tree/master/OpenCV_Python_Blog/sudoku_v_0.0.6)
+
+[Python OCR Library](https://github.com/tmbdev/ocropy)
