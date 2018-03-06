@@ -5,4 +5,6 @@
 
 [Training a Haar Classifier](http://coding-robin.de/2013/07/22/train-your-own-opencv-haar-classifier.html)
 
+[Another Haar Classifier Example](http://note.sonots.com/SciSoftware/haartraining.html)
+
 [Demos of different recognition and filtering techniques](https://github.com/inspirit/jsfeat)
