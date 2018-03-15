@@ -1,21 +1,23 @@
 # MP4 Project Write-up & Reflection: Lost Vegas
 _Raquel Dunoff and Isaac Vandor_
 
-### Project Overview [Maximum 100 words]
+### Project Overview 
 _Write a short abstract describing your project._
 
 Our project allows a user to play blackjack interactively with a computer. Using a real deck of cards, a player can deal cards, have them recognized by the computer, and play a hand of blackjack against the computer in real-time. The card detection mechanism works via OpenCV while the Blackjack game uses a class-based implementation in Python as described in the UML diagram in the _Implementation Section_ below.
 
-### Results [~2-3 paragraphs + figures/examples]
-_Present what you accomplished. This will be different for each project, but screenshots are likely to be helpful._
+### Results 
 
 The output from this Blackjack game is a terminal-based game that works by dealing a random set of cards to the dealer, running the opencv card detection to determine what the player's cards are, and then using those cards as the base for a blackjack game dictated by the player choosing to hit or stay.
 
 Below are some sample outputs from the program:
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/playingcarddetector.png)
-![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/sometimestheplayerwins.png)
+In this image you can see the card reader finding each card and reading what type of card it thinks it is.
 
-### Implementation [~2-3 paragraphs + UML diagram]
+![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/sometimestheplayerwins.png)
+Here we see the terminal with the game play. First it displays the dealer's first card. Next it prompts the player to place the cards under the camera. After the program reads the cards, it prompts the user if they want to hit or stay and follows through with the players response. Once the player decides to stay, it runs the dealers turn and prints the results of the game.
+
+### Implementation 
 _Describe your implementation at a system architecture level. Include a UML class diagram, and talk about the major components, algorithms, data structures and how they fit together. You should also discuss at least one design decision where you had to choose between multiple alternatives, and explain why you made the choice you did._
 
 We used a class structure similar to the poker game we made for Reading Journal 11. This structure includes Card elements that are stored in a list inside a Deck class. A Hand class inherits the Deck class to represent the player and the dealer's different hands of cards. We also added a Game class which contains the functions needed to run and print the game.
@@ -35,7 +37,7 @@ One decision we had to make early on was which OpenCV object detection method to
 
 
 ### Reflection 
-For this project we divided the work into two branches, the gameplay and the card reader. We developed each element individually and then merged them together into the master. This implementation work really well as we were able to work on our own time and then come back together at the end to integrate the two parts. 
+For this project we divided the work into two branches, the game play and the card reader. We developed each element individually and then merged them together into the master. This implementation work really well as we were able to work on our own time and then come back together at the end to integrate the two parts. 
 
 Our project was well scoped as we were able to make the program work and turned in on time. 
 #### Raquel 
