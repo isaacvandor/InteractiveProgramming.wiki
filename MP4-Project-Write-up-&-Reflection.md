@@ -37,4 +37,10 @@ One decision we had to make early on was which OpenCV object detection method to
 ### Reflection 
 For this project we divided the work into two branches, the gameplay and the card reader. We developed each element individually and then merged them together into the master. This implementation work really well as we were able to work on our own time and then come back together at the end to integrate the two parts. 
 
-Our project was well scoped as we were able to make the program work and turned in on time. (Raquel) From this project I became more comfortable with git and learned a lot about working with a teammate on a programming project. This includes thoroughly commenting my code and makign it understandable for my partner to read. (Isaac) I wish I knew OpenCV Python. (Both) No problems arose while working together, so for next time we will probably use similar practices in the following projects. 
+Our project was well scoped as we were able to make the program work and turned in on time. 
+### Raquel 
+From this project I became more comfortable with git and learned a lot about working with a teammate on a programming project. This includes thoroughly commenting my code and making it understandable for my partner to read. 
+### Isaac
+From this project, I became much more comfortable with OpenCV Python and with passing variables within functions into classes in other files in Python. I also spent a lot of time commenting my code and trying to make it readable for my partner since a lot of our work was done remotely.
+### Both Partners
+No problems arose while working together, so for next time we will probably use similar practices in the following projects. Although we did not really use a task manager, that might be more helpful in the future with more teammates and complexity.
