@@ -11,6 +11,8 @@ _Present what you accomplished. This will be different for each project, but scr
 The output from this Blackjack game is a terminal-based game that works by dealing a random set of cards to the dealer, running the opencv card detection to determine what the player's cards are, and then using those cards as the base for a blackjack game dictated by the player choosing to hit or stay.
 
 Below are some sample outputs from the program:
+![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/playingcarddetector.png)
+
 
 ### Implementation [~2-3 paragraphs + UML diagram]
 _Describe your implementation at a system architecture level. Include a UML class diagram, and talk about the major components, algorithms, data structures and how they fit together. You should also discuss at least one design decision where you had to choose between multiple alternatives, and explain why you made the choice you did._
@@ -21,7 +23,7 @@ _To read the cards..._
 
 _Once decision we had to make..._
 
-![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/UMLCropped.png)
+![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/UMLCropped.png)
 
 
 ### Reflection [~2 paragraphs]
