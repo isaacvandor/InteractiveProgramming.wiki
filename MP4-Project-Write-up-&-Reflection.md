@@ -11,6 +11,7 @@ The output from this Blackjack game is a terminal-based game that works by deali
 
 Below are some sample outputs from the program:
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/playingcarddetector.png)
+
 In this image you can see the card reader finding each card and reading what type of card it thinks it is.
 
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/sometimestheplayerwins.png)
