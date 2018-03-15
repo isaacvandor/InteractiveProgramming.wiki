@@ -34,7 +34,7 @@ One decision we had to make early on was which OpenCV object detection method to
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/UMLCropped.png)
 
 
-### Reflection [~2 paragraphs]
-_From a process point of view, what went well? What could you improve? Other possible reflection topics: Was your project appropriately scoped? Did you have a good plan for unit testing? How will you use what you learned going forward? What do you wish you knew before you started that would have helped you succeed?_
+### Reflection 
+For this project we divided the work into two branches, the gameplay and the card reader. We developed each element individually and then merged them together into the master. This implementation work really well as we were able to work on our own time and then come back together at the end to integrate the two parts. 
 
-_Also discuss your team process in your reflection. How did you plan to divide the work (e.g. split by class, always pair program together, etc.) and how did it actually happen? Were there any issues that arose while working together, and how did you address them? What would you do differently next time?_
+Our project was well scoped as we were able to make the program work and turned in on time. (Raquel) From this project I became more comfortable with git and learned a lot about working with a teammate on a programming project. This includes thoroughly commenting my code and makign it understandable for my partner to read. (Isaac) I wish I knew OpenCV Python. (Both) No problems arose while working together, so for next time we will probably use similar practices in the following projects. 
