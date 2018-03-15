@@ -27,9 +27,9 @@ To read the cards, we are using openCV to search for contours in the camera fram
 3) Contour has no parents
 4) Contour has four corners
 
-Once it has determined the contour in the frame is a playing card, the card detection program then does some pre-processing (i.e. flattening the image, finding the perimeter, etc.) and then creates a bounding rectangle around the area of the card where the number and suit show up. After zooming in specifically on this area, the program then finds the best rank and suit match by comparing the image generated from the unknown card in the frame to a training set of data in the `/card_imgs/` folder in the project directory. It then passes the best rank and suit match into the `blackjack.py` file where they are dealt to the player.
+Once it has determined the contour in the frame is a playing card, the card detection program then does some pre-processing (i.e. flattening the image, finding the perimeter, etc.) and then creates a bounding rectangle around the area of the card where the number and suit show up. After zooming in specifically on this area, the program then finds the best rank and suit match by comparing the image generated from the unknown card in the frame to a training set of data in the `/card_imgs/` folder in the project directory. It then passes the best rank and suit match into the `blackjack.py` file where they are then dealt to the player.
 
-_Once decision we had to make..._
+One decision we had to make early on was which OpenCV object detection method to use. After doing a bunch of research, we ultimately settled on contour matching and comparing unknown images to a training set in a weird form of template matching. Before choosing this direction, we were considering optical character recognition, blob detection, training a Haar classifier to find cards, and more. Ultimately, we felt that contour matching was pretty easy and the relative small number of possible cards (i.e. 1-10,Jack-Ace, Spades, Clubs, Queens, Kings) meant that creating a training set of images was within the scope of the project. As a result, we developed a simple card rank and suit isolater using contour matching and then extended upon this to detect cards in real-time.
 
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/UMLCropped.png)
 
