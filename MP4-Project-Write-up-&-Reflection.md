@@ -1,5 +1,5 @@
 # MP4 Project Write-up & Reflection: Lost Vegas
-## Raquel Dunoff and Isaac Vandor
+_Raquel Dunoff and Isaac Vandor_
 
 ### Project Overview [Maximum 100 words]
 _Write a short abstract describing your project._
