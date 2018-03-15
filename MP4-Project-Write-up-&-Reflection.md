@@ -15,6 +15,8 @@ Below are some sample outputs from the program:
 ### Implementation [~2-3 paragraphs + UML diagram]
 _Describe your implementation at a system architecture level. Include a UML class diagram, and talk about the major components, algorithms, data structures and how they fit together. You should also discuss at least one design decision where you had to choose between multiple alternatives, and explain why you made the choice you did._
 
+_We used a class structure similar to the Poker game we made for Reading Journal 11. This structure includes Card elements that are stored in a list inside a Deck class. A Hand class inherits the Deck class to represent the player and the dealer's different hands of cards. We also added a Game class which contains the functions needed to run and print the game._
+
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/UMLCropped.png)
 
 
