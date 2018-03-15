@@ -15,7 +15,7 @@ Below are some sample outputs from the program:
 In this image you can see the card reader finding each card and reading what type of card it thinks it is.
 
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/project_imgs/sometimestheplayerwins.png)
-Here we see the terminal with the game play. First it displays the dealer's first card. Next it prompts the player to place the cards under the camera. After the program reads the cards, it prompts the user if they want to hit or stay and follows through with the players response. Once the player decides to stay, it runs the dealers turn and prints the results of the game.
+Here we see the terminal with the game play. First, it displays the dealer's first card. Next, it prompts the player to place the cards under the camera. After the program reads the cards, it prompts the user if they want to hit or stay and follows through with the players response. Once the player decides to stay, it runs the dealers turn and prints the results of the game.
 
 ### Implementation 
 
