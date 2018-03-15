@@ -3,6 +3,7 @@ _Raquel Dunoff and Isaac Vandor_
 
 ### Project Overview [Maximum 100 words]
 _Write a short abstract describing your project._
+
 Our project allows a user to play blackjack interactively with a computer. Using a real deck of cards, a player can deal cards, have them recognized by the computer, and play a hand of blackjack against the computer in real-time. The card detection mechanism works via OpenCV while the Blackjack game uses a class-based implementation in Python as described in the UML diagram in the _Implementation Section_ below.
 
 ### Results [~2-3 paragraphs + figures/examples]
