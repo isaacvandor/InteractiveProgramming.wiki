@@ -14,6 +14,7 @@ Below are some sample outputs from the program:
 
 ### Implementation [~2-3 paragraphs + UML diagram]
 _Describe your implementation at a system architecture level. Include a UML class diagram, and talk about the major components, algorithms, data structures and how they fit together. You should also discuss at least one design decision where you had to choose between multiple alternatives, and explain why you made the choice you did._
+
 ![](https://github.com/isaacvandor/InteractiveProgramming/blob/master/UMLCropped.png)
 
 
