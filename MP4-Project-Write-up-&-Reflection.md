@@ -18,9 +18,16 @@ Below are some sample outputs from the program:
 ### Implementation [~2-3 paragraphs + UML diagram]
 _Describe your implementation at a system architecture level. Include a UML class diagram, and talk about the major components, algorithms, data structures and how they fit together. You should also discuss at least one design decision where you had to choose between multiple alternatives, and explain why you made the choice you did._
 
-_We used a class structure similar to the poker game we made for Reading Journal 11. This structure includes Card elements that are stored in a list inside a Deck class. A Hand class inherits the Deck class to represent the player and the dealer's different hands of cards. We also added a Game class which contains the functions needed to run and print the game._
+We used a class structure similar to the poker game we made for Reading Journal 11. This structure includes Card elements that are stored in a list inside a Deck class. A Hand class inherits the Deck class to represent the player and the dealer's different hands of cards. We also added a Game class which contains the functions needed to run and print the game.
 
-_To read the cards..._
+To read the cards, we are using openCV to search for contours in the camera frame that are roughly the same size and shape of a playing card. The contour matching uses the following criteria in assessing whether it is a playing card:
+
+1) Contour has a smaller area than the maximum card size
+2) Contour has a bigger area than the minimum card size
+3) Contour has no parents
+4) Contour has four corners
+
+Once it has determined the contour in the frame is a playing card, the card detection program then does some pre-processing (i.e. flattening the image, finding the perimeter, etc.) and then creates a bounding rectangle around the area of the card where the number and suit show up. After zooming in specifically on this area, the program then finds the best rank and suit match by comparing the image generated from the unknown card in the frame to a training set of data in the `/card_imgs/` folder in the project directory. It then passes the best rank and suit match into the `blackjack.py` file where they are dealt to the player.
 
 _Once decision we had to make..._
 
